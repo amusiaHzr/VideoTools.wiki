@@ -2,6 +2,23 @@
 
 使用方式如下
 
+      step 1:
+
+        allprojects {
+		  repositories {
+			  ...
+			  maven { url 'https://jitpack.io' }
+		  }
+	  }
+
+
+      step 2:
+
+      	dependencies {
+	        implementation 'com.github.amusiaHzr:VideoToolsExamples:v1.1'
+	}
+
+
 权限：
 
         <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
