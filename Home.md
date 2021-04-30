@@ -35,23 +35,23 @@
 
 裁剪：
 
-  public void split(View view) {
-        // 需要被裁剪的文件
-        File input = new File(Environment.getExternalStorageDirectory(), "output.mp4");
-        // 裁剪后的文件
-        File output = new File(Environment.getExternalStorageDirectory(), "clip.mp4");
-         // 两个文件地址，裁剪的起始时间，单位秒
-        videoClipper.setPathAndDuration(input.getAbsolutePath(), output.getAbsolutePath(), 10, 30)
-                .setCallback(new VideoCallback() {
-                    @Override
-                    public void onSuccessful(String path) {
-                        Log.d(TAG, "onSuccessful: " + path);
-                    }
+      public void split(View view) {
+            // 需要被裁剪的文件
+            File input = new File(Environment.getExternalStorageDirectory(), "output.mp4");
+            // 裁剪后的文件
+            File output = new File(Environment.getExternalStorageDirectory(), "clip.mp4");
+            // 两个文件地址，裁剪的起始时间，单位秒
+            videoClipper.setPathAndDuration(input.getAbsolutePath(), output.getAbsolutePath(), 10, 30)
+                    .setCallback(new VideoCallback() {
+                        @Override
+                        public void onSuccessful(String path) {
+                            Log.d(TAG, "onSuccessful: " + path);
+                         }
 
-                    @Override
-                    public void onFailed(Exception e) {
-                        Log.d(TAG, "onFailed: " + e.getMessage());
-                    }
-                }).start();
-    }
+                        @Override
+                        public void onFailed(Exception e) {
+                            Log.d(TAG, "onFailed: " + e.getMessage());
+                        }
+                     }).start();
+         }
 
