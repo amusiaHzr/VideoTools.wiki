@@ -4,33 +4,33 @@
 
 合成：
 
-  public void merge(View view) {
-        // 输入文件
-        File firstFile = new File(Environment.getExternalStorageDirectory(), "input1.mp4");
-        File secondFile = new File(Environment.getExternalStorageDirectory(), "input2.mp4");
-        File thirdFile = new File(Environment.getExternalStorageDirectory(), "input.mp4");
-        //输出文件
-        File outputFile = new File(Environment.getExternalStorageDirectory(), "output.mp4");
-        //第一个参数是输出文件地址
-        //后面可输入多个视频合成
-        //合成完毕后回调
-        videoMixer.setPath(outputFile.getAbsolutePath(),
-                firstFile.getAbsolutePath(),
-                secondFile.getAbsolutePath(),
-                thirdFile.getAbsolutePath())
-                .setCallback(new VideoCallback() {
-                    @Override
-                    public void onSuccessful(String path) {
-                        Log.d(TAG, "onSuccessful: " + path);
-                    }
+      public void merge(View view) {
+            // 输入文件
+            File firstFile = new File(Environment.getExternalStorageDirectory(), "input1.mp4");
+            File secondFile = new File(Environment.getExternalStorageDirectory(), "input2.mp4");
+            File thirdFile = new File(Environment.getExternalStorageDirectory(), "input.mp4");
+            //输出文件
+            File outputFile = new File(Environment.getExternalStorageDirectory(), "output.mp4");
+            //第一个参数是输出文件地址
+            //后面可输入多个视频合成
+            //合成完毕后回调
+            videoMixer.setPath(outputFile.getAbsolutePath(),
+                    firstFile.getAbsolutePath(),
+                    secondFile.getAbsolutePath(),
+                    thirdFile.getAbsolutePath())
+                    .setCallback(new VideoCallback() {
+                        @Override
+                        public void onSuccessful(String path) {
+                            Log.d(TAG, "onSuccessful: " + path);
+                        }
 
-                    @Override
-                    public void onFailed(Exception e) {
-                        Log.d(TAG, "onFailed: " + e.getMessage());
-                    }
-                })
-                .start();
-    }
+                        @Override
+                        public void onFailed(Exception e) {
+                            Log.d(TAG, "onFailed: " + e.getMessage());
+                        }
+                    })
+                    .start();
+        }
 
 
 裁剪：
