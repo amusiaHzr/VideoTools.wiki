@@ -4,7 +4,7 @@
 
 合成：
 
-public void merge(View view) {
+  public void merge(View view) {
         // 输入文件
         File firstFile = new File(Environment.getExternalStorageDirectory(), "input1.mp4");
         File secondFile = new File(Environment.getExternalStorageDirectory(), "input2.mp4");
@@ -35,7 +35,7 @@ public void merge(View view) {
 
 裁剪：
 
- public void split(View view) {
+  public void split(View view) {
         // 需要被裁剪的文件
         File input = new File(Environment.getExternalStorageDirectory(), "output.mp4");
         // 裁剪后的文件
