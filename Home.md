@@ -1,4 +1,4 @@
-基于AndroidMediaCodec的视频裁剪合成工具，暂不支持H265编码格式的视频
+基于 Android MediaExtractor 和 MediaMuxer 的视频裁剪合成工具，暂不支持H265编码格式的视频
 
 使用方式如下
 
