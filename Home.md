@@ -1,4 +1,4 @@
-基于AndroidMediaCodec的视频裁剪合成工具，暂时只支持H264编码格式的MP4文件
+基于AndroidMediaCodec的视频裁剪合成工具，暂不支持H265编码格式的视频
 
 使用方式如下
 
