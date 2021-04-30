@@ -1,6 +1,11 @@
 基于AndroidMediaCodec的视频裁剪合成工具，暂时只支持H264编码格式的MP4文件
 
-使用方式：
+使用方式如下
+
+权限：
+
+        <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+        <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
 
 合成：
 
