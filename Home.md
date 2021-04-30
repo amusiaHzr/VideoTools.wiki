@@ -16,7 +16,7 @@
 
       	dependencies {
 	        implementation 'com.github.amusiaHzr:VideoTools:version_1.0'
-	}
+	  }
 
 
 权限：
